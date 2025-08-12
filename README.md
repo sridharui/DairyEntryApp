@@ -21,7 +21,7 @@ Dairy App is an Android application that allows users to create, view, and manag
 
 1. Clone the repository:
     ```sh
-    git clone https://github.com/Ramith-Gunawardana/DairyApp.git
+    git clone (https://github.com/sridharui/DairyEntryApp)
     ```
 2. Open the project in Android Studio.
 3. Build and run the project on an Android device or emulator.
